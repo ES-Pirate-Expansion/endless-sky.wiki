@@ -1,3 +1,3 @@
-Stars near Kaus Australis:
-Kaus Media
-Epsilon Sagitarii
+Stars near Kaus Australis:<br>
+Kaus Media<br>
+Epsilon Sagitarii<br>
